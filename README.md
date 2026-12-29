@@ -10,16 +10,34 @@
 
 ## 프로젝트
 
-| 팀 | 프로젝트 | 한 줄 소개 | 저장소 |
-| --- | --- | --- | --- |
-| **알다마** | 갈피 | 흩어진 대학 공지를 일정 카드로 정리하는 일정 관리 서비스 | [tgthon-aldama](https://github.com/aldama-team/tgthon-aldama) |
-| **wing** | SERAPH GUI | 명령어 없이 SERAPH GPU 작업을 준비하고 제출하는 로컬 GUI | [tghthon26](https://github.com/WingTgthon26/tghthon26) |
-| **배신저스** | 술기록 | 음주 기록으로 다음 날 숙취를 예측하는 앱 | [TGthon-basinjus](https://github.com/jjinyon/TGthon-basinjus) |
-| **스물다섯스물하나** | Donut worry | 단축키로 여는 도넛 모양 e-Campus 학업 관리 프로그램 | [Donut-worry](https://github.com/sweet-potato-cat/Donut-worry) |
-| **티지크크** | 캠퍼스딜 | 중고 거래 및 대여 앱 | [kkApp](https://github.com/tgthonkkk/kkApp) |
+| 순위 | 팀 | 프로젝트 | 한 줄 소개 | 저장소 |
+| :---: | --- | --- | --- | --- |
+| 1 | **스물다섯스물하나** | Donut worry | 단축키로 여는 도넛 모양 e-Campus 학업 관리 프로그램 | [Donut-worry](https://github.com/sweet-potato-cat/Donut-worry) |
+| 2 | **wing** | SERAPH GUI | 명령어 없이 SERAPH GPU 작업을 준비하고 제출하는 로컬 GUI | [tghthon26](https://github.com/WingTgthon26/tghthon26) |
+| 3 | **티지크크** | 캠퍼스딜 | 중고 거래 및 대여 앱 | [kkApp](https://github.com/tgthonkkk/kkApp) |
+| 4 | **알다마** | 갈피 | 흩어진 대학 공지를 일정 카드로 정리하는 일정 관리 서비스 | [tgthon-aldama](https://github.com/aldama-team/tgthon-aldama) |
+| 5 | **배신저스** | 술기록 | 음주 기록으로 다음 날 숙취를 예측하는 앱 | [TGthon-basinjus](https://github.com/jjinyon/TGthon-basinjus) |
 
 <details>
 <summary><b>프로젝트별 주요 기능과 기술 스택</b></summary>
+
+### 스물다섯스물하나 - Donut worry
+
+- 강의 자료 자동 다운로드와 과목별 정리
+- 공지·과제 정리, 미시청 강의 확인, 성적 시뮬레이터
+- 기술: Electron, React, Playwright
+
+### wing - SERAPH GUI
+
+- 코드, 데이터, GPU 조건을 화면에서 입력해 Slurm 작업 제출
+- 제출 전 사전 점검, 작업 상태와 로그 확인
+- 기술: Python, FastAPI, React
+
+### 티지크크 - 캠퍼스딜
+
+- 물품 중고 거래와 대여
+- 임베딩 유사도를 이용한 게시글 검색
+- 기술: React Native(Expo), Spring Boot, Firebase, OpenAI API
 
 ### 알다마 - 갈피
 
@@ -28,29 +46,11 @@
 - 기술: Next.js, TypeScript, Supabase, Gemini
 - 서비스: [tgthon-aldama.netlify.app](https://tgthon-aldama.netlify.app)
 
-### wing - SERAPH GUI
-
-- 코드, 데이터, GPU 조건을 화면에서 입력해 Slurm 작업 제출
-- 제출 전 사전 점검, 작업 상태와 로그 확인
-- 기술: Python, FastAPI, React
-
 ### 배신저스 - 술기록
 
 - 술 종류, 섭취량, 체중 등으로 예상 BAC와 숙취 지수 계산
 - 날짜별 히스토리, 실제 숙취 피드백을 반영한 예측 보정
 - 기술: React Native(Expo), TypeScript
-
-### 스물다섯스물하나 - Donut worry
-
-- 강의 자료 자동 다운로드와 과목별 정리
-- 공지·과제 정리, 미시청 강의 확인, 성적 시뮬레이터
-- 기술: Electron, React, Playwright
-
-### 티지크크 - 캠퍼스딜
-
-- 물품 중고 거래와 대여
-- 임베딩 유사도를 이용한 게시글 검색
-- 기술: React Native(Expo), Spring Boot, Firebase, OpenAI API
 
 </details>
 
